@@ -1,0 +1,13 @@
+@tailwind components;
+@tailwind utilities;
+
+* {
+    padding: 0;
+    padding-bottom: 5px;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+input {
+    padding: 5px 5px;
+}
